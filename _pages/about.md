@@ -43,6 +43,10 @@ My current research interests focus on modelling brain dynamics, developing indi
 
 Wenxia Li, **Junchen Zhou**, Siyuan Luo, Zhiliang Long, Jiang Qiu, Shaoqiang Han, Yuan Chen, Guanqun Yao, Yong Xu, Yong Zhang, Huafu Chen, <span>Jiao Li<sup>*</sup></span>, and <span>Wei Liao<sup>*</sup></span>
 
+<br>
+
+*This study reveals a shared disruption in grey–white matter communication balance across multiple psychiatric disorders that follows a sensorimotor–association axis and is linked to astrocyte-related genes, synaptic pathways, and cognitive function.*
+
 </div>
 </div>
 
@@ -70,6 +74,10 @@ Poster No. 26-P032
 <br>
 
 The **GM-WM FC** resource is publicly available on [our GitHub repository](https://github.com/Tito11-creater/GM-WM-FC)
+
+<br>
+
+*This study shows that white matter actively participates in brain function, with a grey–white matter connectome shaped by neurotransmitter receptors and linked to cognition and brain disorders.*
 
 </div>
 </div>
@@ -100,6 +108,10 @@ Poster No. 495
 The **Multimodal White Matter Atlas (MWMA)** resource is publicly available on [our GitHub repository](https://github.com/Tito11-creater/MWMA)
 
 The **MWMA** is now integrated into [**WhiFun**](https://github.com/Brain-Connectivity-Lab/WhiFuN) — an open-source toolkit for studying the WM FC
+
+<br>
+
+*This study constructs a multimodal, multi-resolution human brain white matter atlas by integrating local microstructural features and global functional dynamics from 7-Tesla MRI data, providing a reliable tool for exploring white matter function and brain–behavior relationships.*
 
 </div>
 </div>
