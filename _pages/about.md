@@ -142,7 +142,7 @@ The peer‑reviewed paper is now available in [Communications Biology](https://w
 - *2019.12* Model student scholarship, UESTC
 
 # 📖 Educations
-- *2025.09 - 2029.09 (expected)*, PhD degree, Department of Physics, Faculty of Science, HKBU
+- *2025.09 - 2029.09 (expected)*, PhD degree, Department of Physics, Faculty of Science and Technology, HKBU
 - *2022.09 - 2025.07*, M.S. degree, Department of Biomedical Engineering, School of Life Science and Technology, UESTC
 - *2018.09 - 2022.07*, B.S. degree, Department of Biomedical Engineering, School of Life Science and Technology, UESTC
 
