@@ -61,6 +61,12 @@ Wenxia Li, **Junchen Zhou**, Siyuan Luo, Zhiliang Long, Jiang Qiu, Shaoqiang Han
 
 Poster No. 26-P032
 
+<br>
+
+The preprint paper is available in [bioRxiv](https://www.biorxiv.org/content/10.64898/2026.12.02.770811v1)
+
+<br>
+
 </div>
 </div>
 
